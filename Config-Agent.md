@@ -36,4 +36,5 @@
   * !!! stackuje se to jen v klientovi, na serveru je samozřejmě furt původní množství itemů  
     * -> vytáhnout těch potionů 50 od každýho není dobrej nápad
     * -> při přesunu 20-ti potionů v jednom do jinýho báglu/brašny to bude furt trvat stejně dlouho jako přesunutí 20-ti potionů samostatně
-* **CarveSeaSerpent** - řeže to modrý sea serpenty věcí nastavenou v *BoneCarver*
+* **CarveSeaSerpent**
+  * řeže to modrý sea serpenty věcí nastavenou v *BoneCarver*
