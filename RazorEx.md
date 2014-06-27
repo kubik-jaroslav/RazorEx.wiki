@@ -1,5 +1,3 @@
-## RazorEx
-
 Vyžaduje .NET Framework 4 a admin práva.
 
 ### [Config Agent](https://bitbucket.org/jaryn_kubik/razorex/wiki/Config Agent)
