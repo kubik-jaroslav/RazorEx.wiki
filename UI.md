@@ -5,7 +5,6 @@
 * **-lock**
   * (od)lockne UI kraviny (krom statusů) -> de s tym hejbat
   * uloží pozice UI kravin
-
 ***
 
 * **-chat**
