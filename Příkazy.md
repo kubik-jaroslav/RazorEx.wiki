@@ -24,11 +24,11 @@
 * **-blast**
   * naklikne Fire Blast (abi knížky z Fire)
 * **-grab**
-  * vypne/zapne [AutoGrab](https://bitbucket.org/jaryn_kubik/razorex/wiki/Config%20Agent)
+  * vypne/zapne [AutoGrab](https://github.com/jaryn-kubik/RazorEx/wiki/Config-Agent)
 * **-healing**
   * vypne/zapne healing, nemusí se lezt do nastavení furt
 * **-friendlyfire**
-  * vypne/zapne [BlockFriendlyFire](https://bitbucket.org/jaryn_kubik/razorex/wiki/Config%20Agent)
+  * vypne/zapne [BlockFriendlyFire](https://github.com/jaryn-kubik/RazorEx/wiki/Config-Agent)
 * **-clean**
   * uklízí bordel v báglu
   * prázdný bágly/regy do herbáře
@@ -40,8 +40,8 @@
   * dá dohromady kuličky (tzn z lootbagu do základního báglu, když sou vytažený)
   * kytky pro pety do plant bagu
   * trashuje žrádlo, iron ore, obyč logy/prkna, kosti, sand, zoogi kundus, šupiny, kůže
-    * lze vypnout/zapnout v Config Agentovi (*CleanerResources, CleanerFood*)
-  * trashuje talismany s bonusama menšíma než je hodnota nastavená v Config Agentovi (*CleanerTalismans*)
+    * lze vypnout/zapnout v Config Agentovi (_CleanerResources, CleanerFood_)
+  * trashuje talismany s bonusama menšíma než je hodnota nastavená v Config Agentovi (_CleanerTalismans_)
   * dává kraviny z fishingu do rybářskýho saku
   * rozbalí + uklídí do knížky sosky (musí se pustit dvakrát)
   * vyklidí obsah kostí (musí ale bejt odevřený)
