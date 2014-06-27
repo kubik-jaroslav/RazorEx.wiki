@@ -6,7 +6,7 @@
   * věc co se nepovedla nasadit se pokusí nasadit znova, funguje správně "*auto move conflicting items*"
   * dress-listy se jménem začínajícím na "_" (tzn. třeba "*_ikgun*") automaticky nasadí i dress-list pojmenovanej "*base*"
 * **Filter**
-  * filtruje systémový (ty šedý) hlášky [podle čísel](https://bitbucket.org/jaryn_kubik/razorex/raw/master/cliloc.txt)
+  * filtruje systémový (ty šedý) hlášky [podle čísel](https://github.com/jaryn-kubik/RazorEx/blob/master/RazorEx/cliloc.txt?raw=true)
   * filter.cfg (přibalen v archivu) - každej řádek jedno číslo
   * v [Config Agentovi](https://github.com/jaryn-kubik/RazorEx/wiki/Config-Agent) se dá vypnout/zapnout
 * **Loot Assist**
