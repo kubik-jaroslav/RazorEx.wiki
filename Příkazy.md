@@ -17,10 +17,6 @@
   * bandí to target bez toho aby to podělávalo healing sebe
 * **-props**
   * vypíše vlastnosti targetnutýho itemu
-* **-backpack set**
-  * zapamatuje si rozmístění věcí v backpacku
-* **-backpack**
-  * nahází je to tam kde byly
 * **-blast**
   * naklikne Fire Blast (abi knížky z Fire)
 * **-grab**
@@ -29,6 +25,12 @@
   * vypne/zapne healing, nemusí se lezt do nastavení furt
 * **-friendlyfire**
   * vypne/zapne [BlockFriendlyFire](https://github.com/jaryn-kubik/RazorEx/wiki/Config-Agent)
+
+### Přesouvání itemů
+* **-backpack set**
+  * zapamatuje si rozmístění věcí v backpacku
+* **-backpack**
+  * nahází je to tam kde byly
 * **-clean**
   * uklízí bordel v báglu
   * prázdný bágly/regy do herbáře
