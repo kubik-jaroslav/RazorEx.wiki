@@ -1,6 +1,5 @@
 * **Healing** - automatickej healing sebe (přes .ebs nebo Razor podle toho jaký bandy najde)
 * **WeaponMoves**
-    * zapnout/vypnout v [Config Agentovi](https://bitbucket.org/jaryn_kubik/razorex/wiki/Config%20Agent)
     * znovu-nahazování abilit zbraní a ninjitsu/bushido kravin
     * ability/bushido/ninjitsu normálně zapínat přes hotkeye kouzel, interní makra nebo ikonky
 * **ContainerPositionFix** - gumpy kontejnerů se odvíraj jen v hracím oknu
