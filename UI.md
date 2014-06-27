@@ -5,7 +5,9 @@
 * **-lock**
   * (od)lockne UI kraviny (krom statusů) -> de s tym hejbat
   * uloží pozice UI kravin
+
 ***
+
 * **-chat**
   * zobrazí journal, co by měl vypisovat jen guild/party/global/ingame chat
   * hejbat/zavírat se dá jen přes vršek (část s nápisem "chat"), d-click na vršek mění okraje (kompaktní X ty se kterejma de měnit velikost)
