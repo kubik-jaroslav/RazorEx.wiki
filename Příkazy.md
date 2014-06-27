@@ -57,6 +57,7 @@
   * přesouvá jen neexcept věci
 * u všech _move_ příkazů to bere parametr pro počet itemů -> _-move 5_ přesune jen 5 itemů
 
+
 * **-sos**
   * loví dokud nevyloví truhlu
 * **-loot**
@@ -73,6 +74,7 @@
     * -> začne vyklikávat akvarijní rybky a házet je do sudu
 * **-sit**
   * hidne to všechny mrtvoly krakenů/leviathanů, water mentálů a sea serpent -> líp se lootí salti/sea teroři (netušim proč sem to pojmenoval zrovna "sit")
+
 
 * **-sosadd**
   * přidá do seznamu sosky v targetnutym pytlíku
