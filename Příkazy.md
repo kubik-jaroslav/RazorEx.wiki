@@ -25,6 +25,11 @@
   * vypne/zapne healing, nemusí se lezt do nastavení furt
 * **-friendlyfire**
   * vypne/zapne [BlockFriendlyFire](https://github.com/jaryn-kubik/RazorEx/wiki/Config-Agent)
+* **-ss**
+  * použije abilitu spectral scimitaru
+* **-bank**
+  * použije bank krystal (u sebe/na zemi) pro otevření banky
+
 
 ### Přesouvání itemů
 * **-backpack set**
@@ -37,28 +42,25 @@
   * prázdný flašky/medovina/smoke bomby/pet res/repairy do brašny
   * mapky do knížky
   * stříbro do knížky
-  * gp do báglu co se nastaví (Config Agent, *GPBag*)
+  * gp do báglu co se nastaví (Agents, CleanerAgent, *GPBag*)
   * munici do toulce
   * dá dohromady kuličky (tzn z lootbagu do základního báglu, když sou vytažený)
   * kytky pro pety do plant bagu
   * trashuje žrádlo, iron ore, obyč logy/prkna, kosti, sand, zoogi kundus, šupiny, kůže
-    * lze vypnout/zapnout v Config Agentovi (_CleanerResources, CleanerFood_)
+    * lze vypnout/zapnout v Agents, CleanerAgent (_CleanerResources, CleanerFood_)
   * trashuje talismany s bonusama menšíma než je hodnota nastavená v Config Agentovi (_CleanerTalismans_)
   * dává kraviny z fishingu do rybářskýho saku
   * rozbalí + uklídí do knížky sosky (musí se pustit dvakrát)
   * vyklidí obsah kostí (musí ale bejt odevřený)
-  * ConfigAgent, CleanerRunics - trashuje to runiky krom nejlepších
-  * ConfigAgent, CleanerSOS - trashuje obyč sosky, dává do knížky jen bílý
-  * Agents, CleanerAgent, GPBag - kam přesouvat gp
-  * Agents, CleanerAgent, 
-  * Agents, CleanerAgent, 
-* **-move**
+  * Agents, CleanerAgent, CleanerRunics - trashuje to runiky krom nejlepších
+  * Agents, CleanerAgent, CleanerSOS - trashuje obyč sosky, dává do knížky jen bílý
+* **-move [_počet_]**
   * targetnou věc A a B -> přesune to všechny věci s grafikou A z kontejneru ve kterym je A do kontejneru B (taková zkratka na univerzální organizer)
-* **-movec**
+* **-movec [_počet_]**
   * stejný jako _-move_, ale neignoruje barvu
-* **-movee**
+* **-movee [_počet_]**
   * přesouvá jen except věci
-* **-movene**
+* **-movene [_počet_]**
   * přesouvá jen neexcept věci
 * u všech _move_ příkazů to bere parametr pro počet itemů -> _-move 5_ přesune jen 5 itemů
 
