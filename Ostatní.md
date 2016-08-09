@@ -1,5 +1,5 @@
 * **Mapy pokladů/SOS zprávy**
-  * ukazuje to pozice map + šipku přesně na místo kde je potřeba kopat
+  * ukazuje to pozice map + šipku přesně na místo kde je potřeba kopat + [index dané pozice](https://github.com/jaryn-kubik/RazorEx/blob/master/RazorEx/treasure.cfg)
 * **Ability monster**
   * vypisuje je to nad hlavou/vlevo na obrazovce v barvě, která de zvolit přes *Options, Search Exemption Hue*
 * **Dress**
@@ -18,3 +18,4 @@
 * Gift of Life 15sec před koncem vypíše, že brzo skončí
 * vypisuje to nad hlavou co se má vepsat do AFK kontroly
 * samo naklikává hudební nástroje při prvnim použití bard skillu (po restartu nebo po změně nástroje)
+* klíče na draka ukazujou z jakýho sou dungu
