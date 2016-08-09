@@ -34,7 +34,7 @@
 * **-clean**
   * uklízí bordel v báglu
   * prázdný bágly/regy do herbáře
-  * prázdný flašky/medovina do brašny
+  * prázdný flašky/medovina/smoke bomby/pet res/repairy do brašny
   * mapky do knížky
   * stříbro do knížky
   * gp do báglu co se nastaví (Config Agent, *GPBag*)
@@ -49,6 +49,9 @@
   * vyklidí obsah kostí (musí ale bejt odevřený)
   * ConfigAgent, CleanerRunics - trashuje to runiky krom nejlepších
   * ConfigAgent, CleanerSOS - trashuje obyč sosky, dává do knížky jen bílý
+  * Agents, CleanerAgent, GPBag - kam přesouvat gp
+  * Agents, CleanerAgent, 
+  * Agents, CleanerAgent, 
 * **-move**
   * targetnou věc A a B -> přesune to všechny věci s grafikou A z kontejneru ve kterym je A do kontejneru B (taková zkratka na univerzální organizer)
 * **-movec**
