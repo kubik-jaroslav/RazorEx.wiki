@@ -3,7 +3,7 @@
   * funguje stejně jako loop makro "cast mirror -> wait sec"
   * nepokouší se castit dyž už nejsou volný sloty + na začátku sleze z mounta
 * **Naturesking**
-  * to samý jen naturesky, ale vymyslel sem tomu hustej název
+  * to samý jen naturesky
 * **Spells**
   * FB, Blesk, KVF, Energy Bolt, masska
     * normálně kouzla v loopu, na začátku zruší předchozí targety, aby to náhodou nepálilo jinam než má
@@ -13,7 +13,7 @@
   * Invisibility
     * invisne a proklikne war
 * **Spells, Heal/Cure self**
-  * místo trapnýho Cure to používá Mass Cure
+  * místo Cure to používá Mass Cure
 * **Evasion**
   * nahazuje samo dokola Evasion
 * **Honor, Primary/Secondary ability**
@@ -43,4 +43,4 @@
   * sní pikantní/česnekovou kuličku
 * **Drink LifeSaving Potion**
   * vychlastá revitku, když ju nenajde, tak zkusí najít na zemi healing orb nebo vychlastá gh/gc
-* **UseKey** (*-key*), **Bandage Target** (*-heal*), **Dress** (*-dress*), **Cleaner** (*-clean*), **SetPet** (*-setpet*), **SOS** (*-sos*), **Loot** (*-loot*), **Fishing** (*-fish*)
+* **UseKey** (*-key*), **Bandage Target** (*-heal*), **Dress** (*-dress*), **Cleaner** (*-clean*), **SetPet** (*-setpet*), **SOS** (*-sos*), **Loot** (*-loot*), **Fishing** (*-fish*), **Spectral Scimitar** (*-ss*)
