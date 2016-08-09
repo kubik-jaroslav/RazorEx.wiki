@@ -16,6 +16,8 @@
   * místo miliardy řádků dmg co to nad mobem zobrazuje zvlášť (base, z hitů, z reflectu, ...) to zobrazuje jen jeden výslednej součet každou ranu
 * **LegendaryPickaxe**
   * nastavit na ench krump -> při zabijí mentálů je to samo kopne
+* **LegendaryHatchet**
+  * nastavit na ench hatchet -> ...
 * **StealthFix**
   * zakáže stealth na Auberon mapě a v Pandě (na serveru je totiž 100% fiz -> +-10 sec kvůli tomu nejde nic dělat)
 * **AutoGrab**
@@ -31,10 +33,18 @@
 * **BlockFriendlyFire**
   * blokuje útoky do vlastních řad
 * **PotionStack**
-  * stackuje tmr a revitky v hlavnim báglu -> menší bordel
+  * stackuje tmr/revitky/gh/mr v hlavnim báglu -> menší bordel
   * aby to začlo fachat je potřeba restart uo
   * !!! stackuje se to jen v klientovi, na serveru je samozřejmě furt původní množství itemů  
     * -> vytáhnout těch potionů 50 od každýho není dobrej nápad
     * -> při přesunu 20-ti potionů v jednom do jinýho báglu/brašny to bude furt trvat stejně dlouho jako přesunutí 20-ti potionů samostatně
 * **CarveSeaSerpent**
   * řeže to modrý sea serpenty věcí nastavenou v *BoneCarver*
+* **FilterHerbar**
+  * filtrování kravin co vypisuje herbář
+* **AutoGuildParty**
+  * automatický přijmutí party od guild členů
+* **RuneBook**
+  * mění výchozí chování tlačítek runebooku (= používání kouzel místo nabití)
+* **DyeMagicalScrolls**
+  * obarvování mag svitků podle jejich typu
