@@ -17,6 +17,7 @@
   * stačí i začatek názvu, třeba "-skill track" nebo "-skill lock"
   * "-skill" samotný (od)lockne skill ikonky aby s nima nešlo hejbat
   * kliknutí prostředním tlačítkem myši to danej skil použije rovnou na last target
+  * ConfigAgent, SkillIconSize - možnost měnit velikost skill ikonek
 * **-spell kruh číslo**
   * ikonky na kouzla, kruh/číslo (i pro necro, spellw, ...) se dá vzít ze spells.def v adresáři Razoru
   * kliknutí prostředním tlačítkem myši to zacastí na last target
@@ -31,7 +32,7 @@
   * info se zobrazí kliknutím na ikonku, čas do konce buffu to píše vedle ikonky
   * při d-clicku to mění směr (dolů vs doprava)
   * neskáče to tak debilně jak ten normální
-  * zobrazuje i honor (resp. perfection), cons arma, silence, flames of revenge
+  * zobrazuje i honor (resp. perfection), cons arma, silence, flames of revenge, blessed hammer, wandering plague
 * **-radar**
   * po dclicku změní okraje aby se to dalo zvětšovat/zmenšovat
   * zobrazuje členy party
